@@ -1980,6 +1980,12 @@ button {
     min-height: 70vh;
   }
 
+  .hero-monogram {
+
+  /* Optical correction */
+  padding-right: 21px;
+}
+
 
   .intro-copy h1 {
     font-size: 46px;
@@ -2078,6 +2084,7 @@ button {
 
 .names h2 span {
   white-space: nowrap;
+  font-size: 40px;
 }
 
 
