@@ -1355,12 +1355,39 @@ button {
   display: block;
 }
 
+/* GROOM AND BRIDE FAMILY DETAILS */
+
+.names h2 .name-person {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.names h2 .family-detail {
+  display: block;
+
+  margin-top: 12px;
+
+  font-family: "DM Sans", sans-serif;
+
+  font-size: clamp(10px, 1.5vw, 13px);
+
+  font-weight: 500;
+
+  line-height: 1.5;
+
+  letter-spacing: 0.18em;
+
+  text-transform: uppercase;
+
+  color: var(--muted);
+}
+
 
 .names h2 small {
   display: block;
 
   font:
-    400 37px "Great Vibes",
+    400 67px "Great Vibes",
     cursive;
 
   color: var(--gold);

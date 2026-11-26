@@ -138,7 +138,7 @@ function App() {
 
   const initials = useMemo(
     () =>
-      `${invitation.groom[5]} & ${invitation.bride[0]}`,
+      `${invitation.groom[7]} & ${invitation.bride[0]}`,
     []
   );
 
@@ -667,7 +667,7 @@ function EnvelopeScreen({
                 ease: [0.16, 1, 0.3, 1]
               }}
             >
-              Faisal
+              Shadman
             </motion.span>
 
 
@@ -720,7 +720,7 @@ function EnvelopeScreen({
                 ease: [0.16, 1, 0.3, 1]
               }}
             >
-              Zainab
+              Mahek
             </motion.span>
 
 
@@ -1148,7 +1148,7 @@ function Hero({
     ease: "easeInOut"
   }}
 >
-  <span>SCROLL DOWN</span>
+  <span>SCROLL UP</span>
 
   <ArrowDown
     size={18}
@@ -1202,12 +1202,18 @@ function Names({
         custom={scrollDirection}
       >
 
-        <motion.span
+        {/* GROOM */}
+        <motion.div
+          className="name-person"
           variants={fadeUp}
           custom={scrollDirection}
         >
-          {invitation.groom}
-        </motion.span>
+          <span>{invitation.groom}</span>
+
+          <span className="family-detail">
+            S/O Mr. Mohammed Shoyeb Shaikh
+          </span>
+        </motion.div>
 
 
         <motion.small
@@ -1218,12 +1224,18 @@ function Names({
         </motion.small>
 
 
-        <motion.span
+        {/* BRIDE */}
+        <motion.div
+          className="name-person"
           variants={fadeUp}
           custom={scrollDirection}
         >
-          {invitation.bride}
-        </motion.span>
+          <span>{invitation.bride}</span>
+
+          <span className="family-detail">
+            D/O Mr. Altaf Mulla
+          </span>
+        </motion.div>
 
       </motion.h2>
 
@@ -1542,7 +1554,7 @@ function QuoteSection({
 function Countdown() {
 
   const targetDate = useMemo(
-    () => new Date("2026-11-06T19:00:00+05:30"),
+    () => new Date("2026-12-23T19:00:00+05:30"),
     []
   );
 
@@ -1672,7 +1684,7 @@ function Countdown() {
 
 
       <span className="countdown-caption">
-        UNTIL THE NIKAH
+        UNTIL THE RECEPTION
       </span>
 
     </motion.div>
@@ -1872,7 +1884,7 @@ function Closing({
 function initialsFromInvitation() {
 
   return (
-    `${invitation.groom[5]} & ${invitation.bride[0]}`
+    `${invitation.groom[7]} & ${invitation.bride[0]}`
   );
 }
 
