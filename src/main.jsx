@@ -1213,7 +1213,7 @@ function Names({
           <motion.span className="family-detail">
             S/O Mr. Mohammed Shoyeb Shaikh&nbsp;
             <span className="mother-name">
-              &&nbsp;Mrs. Gulnar Shoyed Shaikh
+              &&nbsp;Mrs. Gulnar Shoyeb Shaikh
             </span>
           </motion.span>
         </motion.div>
