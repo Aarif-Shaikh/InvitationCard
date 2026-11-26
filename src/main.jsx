@@ -837,30 +837,30 @@ function EnvelopeScreen({
           ===================================================== */}
 
       <motion.div
-  className="tap-hint"
-  animate={
-    opening
-      ? {
-          opacity: 0,
-          y: 10
+        className="tap-hint"
+        animate={
+          opening
+            ? {
+              opacity: 0,
+              y: 10
+            }
+            : {
+              opacity: [0.55, 1, 0.55],
+              y: [0, -4, 0]
+            }
         }
-      : {
-          opacity: [0.55, 1, 0.55],
-          y: [0, -4, 0]
-        }
-  }
-  transition={{
-    repeat: opening ? 0 : Infinity,
-    duration: 1.8,
-    ease: "easeInOut"
-  }}
->
-  <ArrowUp size={16} strokeWidth={1.6} />
+        transition={{
+          repeat: opening ? 0 : Infinity,
+          duration: 1.8,
+          ease: "easeInOut"
+        }}
+      >
+        <ArrowUp size={16} strokeWidth={1.6} />
 
-  <span>
-    TAP TO OPEN
-  </span>
-</motion.div>
+        <span>
+          TAP TO OPEN
+        </span>
+      </motion.div>
 
 
       <motion.div
@@ -1137,24 +1137,24 @@ function Hero({
 
 
         <motion.div
-  className="scroll-cue"
-  animate={{
-    y: [0, 5, 0],
-    opacity: [0.55, 1, 0.55]
-  }}
-  transition={{
-    repeat: Infinity,
-    duration: 1.8,
-    ease: "easeInOut"
-  }}
->
-  <span>SCROLL UP</span>
+          className="scroll-cue"
+          animate={{
+            y: [0, 5, 0],
+            opacity: [0.55, 1, 0.55]
+          }}
+          transition={{
+            repeat: Infinity,
+            duration: 1.8,
+            ease: "easeInOut"
+          }}
+        >
+          <span>SCROLL UP</span>
 
-  <ArrowDown
-    size={18}
-    strokeWidth={1.4}
-  />
-</motion.div>
+          <ArrowDown
+            size={18}
+            strokeWidth={1.4}
+          />
+        </motion.div>
 
       </motion.div>
 
@@ -1210,9 +1210,12 @@ function Names({
         >
           <span>{invitation.groom}</span>
 
-          <span className="family-detail">
-            S/O Mr. Mohammed Shoyeb Shaikh
-          </span>
+          <motion.span className="family-detail">
+            S/O Mr. Mohammed Shoyeb Shaikh&nbsp;
+            <span className="mother-name">
+              &&nbsp;Mrs. Gulnar Shoyed Shaikh
+            </span>
+          </motion.span>
         </motion.div>
 
 
@@ -1232,9 +1235,12 @@ function Names({
         >
           <span>{invitation.bride}</span>
 
-          <span className="family-detail">
-            D/O Mr. Altaf Mulla
-          </span>
+          <motion.span className="family-detail">
+            D/O Mr. Altaf Mulla&nbsp;
+            <span className="mother-name">
+               &&nbsp;Mrs. Shahenaz Altaf Mulla
+            </span>
+          </motion.span>
         </motion.div>
 
       </motion.h2>

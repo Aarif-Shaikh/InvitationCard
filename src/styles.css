@@ -2091,6 +2091,12 @@ button {
       cursive;
   }
 
+  .names h2 .family-detail .mother-name {
+    display: block;
+    font-size: inherit;
+    white-space: normal;
+  }
+
 
   .quote {
     min-height: 75vh;
