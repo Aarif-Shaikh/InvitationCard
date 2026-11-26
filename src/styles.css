@@ -834,9 +834,7 @@ button {
 }
 
 .tap-hint svg {
-  filter: drop-shadow(
-    0 0 7px rgba(224, 200, 134, 0.3)
-  );
+  filter: drop-shadow(0 0 7px rgba(224, 200, 134, 0.3));
 }
 
 
@@ -1320,9 +1318,7 @@ button {
 }
 
 .scroll-cue svg {
-  filter: drop-shadow(
-    0 0 7px rgba(224, 200, 134, 0.28)
-  );
+  filter: drop-shadow(0 0 7px rgba(224, 200, 134, 0.28));
 }
 
 
@@ -1974,7 +1970,7 @@ button {
     margin:
       30px 0 18px;
   }
- 
+
 
   .hero-frame {
     min-height: 70vh;
@@ -1982,9 +1978,9 @@ button {
 
   .hero-monogram {
 
-  /* Optical correction */
-  padding-right: 21px;
-}
+    /* Optical correction */
+    padding-right: 21px;
+  }
 
 
   .intro-copy h1 {
@@ -2071,21 +2067,29 @@ button {
 
 
   .event h3 {
-  font-size: 32px;
-  line-height: 0.95;
-  margin: 22px 0 38px;
-}
+    font-size: 32px;
+    line-height: 0.95;
+    margin: 22px 0 38px;
+  }
 
 
   .names h2 {
-  font-size: 56px;
-  line-height: 0.9;
-}
+    font-size: 56px;
+    line-height: 0.9;
+  }
 
-.names h2 span {
-  white-space: nowrap;
-  font-size: 40px;
-}
+  .names h2 span {
+    white-space: nowrap;
+    font-size: 50px;
+  }
+
+  .names h2 small {
+    display: block;
+
+    font:
+      400 42px "Great Vibes",
+      cursive;
+  }
 
 
   .quote {
