@@ -7,7 +7,7 @@ export const invitation = {
     time: "11:00 AM",
     venue: "Maszid-E-Kuba",
     address: "Sawantwadi, Maharashtra - 416510",
-    mapLink: "https://maps.app.goo.gl/kBmG2RerhyDvLahM9"
+    mapLink: "https://maps.app.goo.gl/U4QddnkS47DFywax5"
   },
   reception: {
     date: "Wednesday, 23rd December 2026",
